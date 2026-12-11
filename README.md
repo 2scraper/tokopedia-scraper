@@ -451,9 +451,10 @@ fine.
 Four separately-billed 2Captcha products sit behind one key.
 
 **The Scraping Browser API** is what makes this work at all, given that a
-plain address gets no response. `--cdp-endpoint` takes:
+plain address gets no response. `--cdp-endpoint` takes the endpoint as the
+dashboard gives it:
 
-    ws://{login}-zone-scraping_browser-country-{cc}-pid-{profileId}:{password}@cb.2captcha.com:9222
+    ws://{login}-country-{cc}-pid-{profileId}:{password}@cb.2captcha.com:9222
 
 `country-` picks the exit country — which on this site affects **getting in**
 and nothing about what comes back. `pid-` is a profile with persistent
